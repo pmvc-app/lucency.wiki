@@ -9,3 +9,6 @@ Welcome to the lucency wiki!
 
 # Google Tag
    * https://tagmanager.google.com/
+
+## Heap
+   * https://heapanalytics.com/app/visualizer
