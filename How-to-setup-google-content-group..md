@@ -9,3 +9,8 @@
    * such as set to index 1, you could have 5 content group field
 ![content group slot](https://pmvc.github.io/config_content_group_slot.png)
 
+## Config with GTM
+   * https://tagmanager.google.com
+### Add a data layer variable
+   * ![Add dl variable](https://pmvc.github.io/content_group_gtm_dl_variable.png)
+   * ![Data layer variable detail](https://pmvc.github.io/content_group_gtm_dl_variable_detail.png)
