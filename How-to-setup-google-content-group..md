@@ -1,6 +1,10 @@
-## config analytics
+## Config analytics
 ### Go to analytics admin
-![analytics admin](https://pmvc.github.io/content_group_analytics_admin.png)
-### set the content group name
+   * https://analytics.google.com/analytics/web/?authuser=0#management/Settings/
+   * ![analytics admin](https://pmvc.github.io/content_group_analytics_admin.png)
+### Set the content group name
    * will use in GTM (google tag manage)
 ![config name](https://pmvc.github.io/config_content_group_name.png)
+### Set the content group slot
+   * such as set to index 1, you could have 5 content group field
+
