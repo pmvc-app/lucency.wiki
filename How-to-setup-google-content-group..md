@@ -7,4 +7,5 @@
 ![config name](https://pmvc.github.io/config_content_group_name.png)
 ### Set the content group slot
    * such as set to index 1, you could have 5 content group field
+![content group slot](https://pmvc.github.io/config_content_group_slot.png)
 
