@@ -14,3 +14,5 @@
 ### Add a data layer variable
    * ![Add dl variable](https://pmvc.github.io/content_group_gtm_dl_variable.png)
    * ![Data layer variable detail](https://pmvc.github.io/content_group_gtm_dl_variable_detail.png)
+### Set with Tags
+   * ![set tags](https://pmvc.github.io/content_group_gtm_set_tag.png)
