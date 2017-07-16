@@ -6,6 +6,8 @@ Welcome to the lucency wiki!
 * Action list
    * https://developers.facebook.com/docs/facebook-pixel/api-reference
    * https://www.facebook.com/business/help/952192354843755
+* Facebook audience insights
+   * https://www.facebook.com/ads/audience-insights
 
 # Google Tag
    * https://tagmanager.google.com/
