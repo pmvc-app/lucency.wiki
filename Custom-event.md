@@ -10,7 +10,7 @@
 ## draft
 ### hierarchy
 ```
-evnets = [
+events = [
    ...
    [
       event,
