@@ -1,0 +1,1 @@
+/lucency/view?params[events][][event]=testEvent
