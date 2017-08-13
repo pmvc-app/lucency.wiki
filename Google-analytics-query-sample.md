@@ -1,0 +1,2 @@
+### Best product topn
+   * https://ga-dev-tools.appspot.com/query-explorer/?start-date=7daysAgo&end-date=today&metrics=ga%3AproductDetailViews&dimensions=ga%3ApageTitle%2Cga%3AproductSku&sort=-ga%3AproductDetailViews&include-empty-rows=false
