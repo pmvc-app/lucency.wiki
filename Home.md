@@ -9,8 +9,11 @@ Welcome to the lucency wiki!
 * Facebook audience insights
    * https://www.facebook.com/ads/audience-insights
 
-# Google Tag
+# Google
+* Google Tag
    * https://tagmanager.google.com/
+* Google Analytics
+   * https://analytics.google.com/
 
-## Heap
+# Heap
    * https://heapanalytics.com/app/visualizer
