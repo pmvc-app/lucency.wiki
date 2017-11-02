@@ -1,0 +1,1 @@
+# https://www.simoahava.com/gtm-tips/track-url-fragments-as-pageviews/
