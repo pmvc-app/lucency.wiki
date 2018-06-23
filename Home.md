@@ -16,6 +16,8 @@ Welcome to the lucency wiki!
    * https://tagmanager.google.com/
 * Google Analytics
    * https://analytics.google.com/
+* Google Search Console
+   * https://www.google.com/webmasters/tools/home
 
 # Heap
    * https://heapanalytics.com/app/visualizer
