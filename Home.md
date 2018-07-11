@@ -21,3 +21,6 @@ Welcome to the lucency wiki!
 
 # Heap
    * https://heapanalytics.com/app/visualizer
+
+# Blog
+   * https://www.simoahava.com/
