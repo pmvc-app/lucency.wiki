@@ -1,3 +1,3 @@
-= Outbound Link
-從你的網站連到別人的網站
-https://seo.dns.com.tw/archives/428
+== Outbound Link
+* 從你的網站連到別人的網站
+* https://seo.dns.com.tw/archives/428
