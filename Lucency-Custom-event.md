@@ -11,7 +11,7 @@
    * Google tag not support custom event.
    * Heap support multi events in one request.
 
-## draft
+## Draft
 ### hierarchy
 ```
 events = [
