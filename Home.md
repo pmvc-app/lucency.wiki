@@ -25,3 +25,4 @@ Welcome to the lucency wiki!
 # Blog
    * https://www.simoahava.com/
    * https://moz.com/blog/category/search-engines
+   * https://www.lunametrics.com/blog/
