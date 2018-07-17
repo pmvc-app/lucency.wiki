@@ -1,0 +1,2 @@
+== Exclude internal traffic
+https://support.google.com/analytics/answer/1034840
