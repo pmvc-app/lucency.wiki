@@ -5,5 +5,7 @@ toc::[]
 == Add Custom Search engines
 Admin -> User -> Tracking Info -> Organic Search Sources
 
+image::https://user-images.githubusercontent.com/1877738/42921196-2657ea3e-8b4d-11e8-929c-1255d8311249.png[Custom Search Engines]
+
 == List of default search engines 
 https://support.google.com/analytics/answer/2795821#searchEngine
