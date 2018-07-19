@@ -2,5 +2,8 @@
 :toc-placement!:
 toc::[]
 
+== Add Custom Search engines
+Admin -> User -> Tracking Info -> Organic Search Sources
+
 == List of default search engines 
 https://support.google.com/analytics/answer/2795821#searchEngine
