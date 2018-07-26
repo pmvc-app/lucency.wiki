@@ -6,7 +6,7 @@ toc::[]
 https://ga-dev-tools.appspot.com/query-explorer
 
 === Sample Query
-https://github.com/pmvc-app/lucency/wiki/Google-analytics-sample-query
+https://github.com/pmvc-app/lucency/wiki/Google-analytics-sample-query[Google-analytics-sample-query]
 
 == Dimensions
 https://developers.google.com/analytics/devguides/reporting/core/dimsmets
