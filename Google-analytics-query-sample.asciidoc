@@ -18,4 +18,4 @@ https://ga-dev-tools.appspot.com/query-explorer/?ids=ga%3A102963457&start-date=1
    * https://ga-dev-tools.appspot.com/query-explorer/?start-date=100daysAgo&end-date=today&metrics=ga%3Apageviews&dimensions=ga%3Akeyword&filters=ga%3Akeyword!~%5E%5B0-9a-zA-Z%20%5D*%24&include-empty-rows=false
 
 == Outbound link
-* https://ga-dev-tools.appspot.com/query-explorer/?start-date=300daysAgo&end-date=today&metrics=ga%3AtotalEvents&dimensions=ga%3AeventLabel&filters=ga%3AeventLabel%3D%40%22href%22%3Bga%3AeventLabel!%40%22href%22%3A%22%22%3Bga%3AeventLabel!%40[SiteName]
+* https://ga-dev-tools.appspot.com/query-explorer/?start-date=300daysAgo&end-date=today&metrics=ga%3AtotalEvents&dimensions=ga%3AeventLabel&filters=ga%3AeventLabel%3D%40%22href%22%3Bga%3AeventLabel!%40%22href%22%3A%22%22%3Bga%3AeventLabel!%40SiteName
