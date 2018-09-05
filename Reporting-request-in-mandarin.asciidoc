@@ -34,6 +34,9 @@ toc::[]
 	以此類推, 列出24小時每個小時的成交單量 (這樣可以在廣告投放時, 把成交不好的時段省略)
    * 列出一個表, 一個星期星期一到日, 每天的成交單量
 
----
+== 退貨
    * 貨到付款拒收比例
    * 產品退貨比例
+
+== Remarketing audiences you create
+   * https://support.google.com/analytics/answer/2611820?hl=en
