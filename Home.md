@@ -26,3 +26,6 @@ Welcome to the lucency wiki!
    * https://www.simoahava.com/
    * https://moz.com/blog/category/search-engines
    * https://www.lunametrics.com/blog/
+
+# HTML decode
+https://www.url-encode-decode.com/
