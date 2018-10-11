@@ -31,5 +31,3 @@ toc::[]
    * https://moz.com/blog/category/search-engines
    * https://www.lunametrics.com/blog/
 
-== HTML decode
-https://www.url-encode-decode.com/
