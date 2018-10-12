@@ -11,6 +11,9 @@ toc::[]
    * Search 
    ** How Enhanced Ecommerce checkout-behavior dimensions map to funnel-step metrics
 
+== Ecommerce dimension list
+   * https://developers.google.com/analytics/devguides/reporting/core/dimsmets#view=detail&group=ecommerce
+
 == Missing Ecommerce data
    * https://support.google.com/analytics/answer/1037063?hl=en
 
