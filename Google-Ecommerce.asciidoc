@@ -1,0 +1,18 @@
+:toc:
+:toc-placement!:
+toc::[]
+
+= Tag Manager (Ecommerce Tracking)
+   * https://support.google.com/tagmanager/answer/6107169
+   * https://developers.google.com/tag-manager/enhanced-ecommerce
+
+== Checkout Behavior Analysis
+   * https://support.google.com/analytics/answer/6014872?hl=en#cba
+   * Search 
+   ** How Enhanced Ecommerce checkout-behavior dimensions map to funnel-step metrics
+
+== Missing Ecommerce data
+   * https://support.google.com/analytics/answer/1037063?hl=en
+
+== Analytics
+   * https://developers.google.com/analytics/devguides/collection/analyticsjs/enhanced-ecommerce
