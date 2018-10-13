@@ -6,10 +6,14 @@ toc::[]
    * https://support.google.com/tagmanager/answer/6107169
    * https://developers.google.com/tag-manager/enhanced-ecommerce
 
+== Demo site
+   * https://enhancedecommerce.appspot.com/
+
 == Checkout Behavior Analysis
    * https://support.google.com/analytics/answer/6014872?hl=en#cba
    * Search 
    ** How Enhanced Ecommerce checkout-behavior dimensions map to funnel-step metrics
+   * After inspect Google Ecommerce demo store, after each checkout_option need call checkout again
 
 == Ecommerce dimension list
    * https://developers.google.com/analytics/devguides/reporting/core/dimsmets#view=detail&group=ecommerce
