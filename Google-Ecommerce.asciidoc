@@ -18,8 +18,11 @@ toc::[]
 == Ecommerce dimension list
    * https://developers.google.com/analytics/devguides/reporting/core/dimsmets#view=detail&group=ecommerce
 
-== Missing Ecommerce data
+== Data
+=== Missing Ecommerce data
    * https://support.google.com/analytics/answer/1037063?hl=en
+=== Analyze Enhanced Ecommerce data
+   * https://support.google.com/analytics/answer/6014873?hl=zh-Hant
 
 == Analytics
    * https://developers.google.com/analytics/devguides/collection/analyticsjs/enhanced-ecommerce
