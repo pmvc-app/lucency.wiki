@@ -1,3 +1,9 @@
+:toc:
+:toc-placement!:
+toc::[]
 
 == Create Service key
 https://console.cloud.google.com/apis/credentials/serviceaccountkey
+
+== Google api dashboard
+https://console.developers.google.com/apis/dashboard
