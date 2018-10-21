@@ -2,11 +2,8 @@
 :toc-placement!:
 toc::[]
 
-== Create Service key
-https://console.cloud.google.com/apis/credentials/serviceaccountkey
-
-== Google api dashboard
-https://console.developers.google.com/apis/dashboard
+== API How to
+https://github.com/pmvc-plugin/google_api/wiki
 
 == Python
 https://developers.google.com/analytics/devguides/reporting/core/v3/quickstart/service-py
