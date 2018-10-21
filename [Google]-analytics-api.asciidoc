@@ -7,3 +7,6 @@ https://console.cloud.google.com/apis/credentials/serviceaccountkey
 
 == Google api dashboard
 https://console.developers.google.com/apis/dashboard
+
+== Python
+https://developers.google.com/analytics/devguides/reporting/core/v3/quickstart/service-py
