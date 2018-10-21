@@ -11,8 +11,8 @@ https://github.com/pmvc-app/lucency/wiki/Google-analytics-sample-query[Google-an
 == Dimensions
 https://developers.google.com/analytics/devguides/reporting/core/dimsmets
 
-== Google api dashboard
-https://console.developers.google.com/apis/dashboard
+== Google Analytics API
+https://github.com/pmvc-app/lucency/wiki/%5BGoogle%5D-analytics-api/
 
 == What are the differences between filters and segments?
 https://support.google.com/analytics/answer/7331978
