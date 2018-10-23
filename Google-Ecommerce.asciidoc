@@ -26,8 +26,10 @@ toc::[]
    * https://support.google.com/analytics/answer/6014873?hl=zh-Hant
 
 == Simo Ahava
-   * https://www.simoahava.com/analytics/enhanced-ecommerce-tips-and-learnings/
-   * https://www.simoahava.com/analytics/enhanced-ecommerce-guide-for-google-tag-manager/
+   * Tip
+   ** https://www.simoahava.com/analytics/enhanced-ecommerce-tips-and-learnings/
+   * Guide
+   ** https://www.simoahava.com/analytics/enhanced-ecommerce-guide-for-google-tag-manager/
 
 == Analytics
    * https://developers.google.com/analytics/devguides/collection/analyticsjs/enhanced-ecommerce
