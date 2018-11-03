@@ -39,4 +39,5 @@ toc::[]
    * 產品退貨比例
 
 == Remarketing audiences you create
-   * https://support.google.com/analytics/answer/2611820?hl=en
+   * https://support.google.com/analytics/answer/2611820
+   * https://support.google.com/analytics/answer/6014873
