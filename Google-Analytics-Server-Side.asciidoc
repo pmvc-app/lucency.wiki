@@ -8,4 +8,5 @@ https://www.optimizesmart.com/understanding-universal-analytics-measurement-prot
 == API
 https://github.com/pmvc-app/lucency/wiki/%5BGoogle%5D-analytics-api
 
+== Server side beacon php example
 https://ttmm.io/tech/server-side-analytics-google/
