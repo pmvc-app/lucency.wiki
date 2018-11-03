@@ -22,4 +22,3 @@ https://support.google.com/analytics/answer/7331978
    * A non-bounce is a visitor who proceded to view at least one more page on your site beyond your landing page.
 
 == Server side google analytics
-https://ttmm.io/tech/server-side-analytics-google/
