@@ -1,4 +1,6 @@
-
+:toc:
+:toc-placement!:
+toc::[]
 
 
 https://www.optimizesmart.com/understanding-universal-analytics-measurement-protocol
