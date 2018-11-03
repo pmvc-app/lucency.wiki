@@ -25,6 +25,9 @@ toc::[]
 === Analyze Enhanced Ecommerce data
    * https://support.google.com/analytics/answer/6014873?hl=zh-Hant
 
+=== Remarketing audiences you create
+   * https://support.google.com/analytics/answer/2611820
+
 == Simo Ahava
    * Tip
    ** https://www.simoahava.com/analytics/enhanced-ecommerce-tips-and-learnings/
