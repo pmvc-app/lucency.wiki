@@ -19,3 +19,23 @@ https://ga-dev-tools.appspot.com/query-explorer/?ids=ga%3A102963457&start-date=1
 
 == Outbound link
 * https://ga-dev-tools.appspot.com/query-explorer/?start-date=300daysAgo&end-date=today&metrics=ga%3AtotalEvents&dimensions=ga%3AeventLabel&filters=ga%3AeventLabel%3D%40%22href%22%3Bga%3AeventLabel!%40%22href%22%3A%22%22%3Bga%3AeventLabel!%40SiteName
+
+
+== ECommerce
+=== Add to cart session =1
+https://ga-dev-tools.appspot.com/query-explorer/?start-date=18daysAgo&end-date=today&metrics=ga%3Asessions%2Cga%3Atransactions%2Cga%3AproductDetailViews&dimensions=ga%3AuserBucket%2Cga%3Asource%2Cga%3Adimension1%2Cga%3AshoppingStage&filters=ga%3Asource%3D%40line%3Bga%3Adimension1!%3D0%3Bga%3AshoppingStage%3D%3DADD_TO_CART%3Bga%3AproductDetailViews%3E%3D3&segment=users%3A%3Acondition%3A%3Aga%3Asource%3D%40line%3Busers%3A%3Acondition%3A%3Aga%3Asessions%3D%3D1%3Busers%3A%3Acondition%3A%3Aga%3Atransactions%3C%3D0&include-empty-rows=false
+
+=== Add to cart session>2
+https://ga-dev-tools.appspot.com/query-explorer/?start-date=18daysAgo&end-date=today&metrics=ga%3Asessions%2Cga%3Atransactions%2Cga%3AproductDetailViews&dimensions=ga%3AuserBucket%2Cga%3Asource%2Cga%3Adimension1%2Cga%3AshoppingStage&filters=ga%3Asource%3D%40line%3Bga%3Adimension1!%3D0%3Bga%3AshoppingStage%3D%3DADD_TO_CART%3Bga%3AproductDetailViews%3E%3D3%3Bga%3Asessions%3E1&segment=users%3A%3Acondition%3A%3Aga%3Asource%3D%40line%3Busers%3A%3Acondition%3A%3Aga%3Asessions%3E%3D2%3Busers%3A%3Acondition%3A%3Aga%3Atransactions%3C%3D0&include-empty-rows=false
+
+=== Without transations session =1
+https://ga-dev-tools.appspot.com/query-explorer/?start-date=18daysAgo&end-date=today&metrics=ga%3Asessions%2Cga%3Atransactions%2Cga%3AproductDetailViews&dimensions=ga%3AuserBucket%2Cga%3Asource%2Cga%3Adimension1&filters=ga%3Asource%3D%40line%3Bga%3Adimension1!%3D0%3Bga%3AproductDetailViews%3E%3D3%3Bga%3Asessions%3D%3D1&segment=users%3A%3Acondition%3A%3Aga%3Asource%3D%40line%3Busers%3A%3Acondition%3A%3Aga%3Asessions%3D%3D1%3Busers%3A%3Acondition%3A%3Aga%3Atransactions%3C%3D0&include-empty-rows=false
+
+=== Without transations session >2
+https://ga-dev-tools.appspot.com/query-explorer/?start-date=18daysAgo&end-date=today&metrics=ga%3Asessions%2Cga%3Atransactions%2Cga%3AproductDetailViews&dimensions=ga%3AuserBucket%2Cga%3Asource%2Cga%3Adimension1&filters=ga%3Asource%3D%40line%3Bga%3Adimension1!%3D0%3Bga%3AproductDetailViews%3E%3D3%3Bga%3Asessions%3E%3D2&segment=users%3A%3Acondition%3A%3Aga%3Asource%3D%40line%3Busers%3A%3Acondition%3A%3Aga%3Asessions%3E%3D2%3Busers%3A%3Acondition%3A%3Aga%3Atransactions%3C%3D0&include-empty-rows=false&max-results=1500
+
+=== with transations session =1
+https://ga-dev-tools.appspot.com/query-explorer/?start-date=18daysAgo&end-date=today&metrics=ga%3Asessions%2Cga%3Atransactions%2Cga%3AproductDetailViews&dimensions=ga%3AuserBucket%2Cga%3Asource&filters=ga%3Asource%3D%40line%3Bga%3Adimension1!%3D0%3Bga%3AproductDetailViews%3E%3D3%3Bga%3Asessions%3D%3D1%3Bga%3Atransactions%3E%3D1&segment=users%3A%3Acondition%3A%3Aga%3Asource%3D%40line%3Busers%3A%3Acondition%3A%3Aga%3Asessions%3D%3D1%3Busers%3A%3Acondition%3A%3Aga%3Atransactions%3E%3D1&include-empty-rows=false
+
+=== with transations session >2
+https://ga-dev-tools.appspot.com/query-explorer/?start-date=18daysAgo&end-date=today&metrics=ga%3Asessions%2Cga%3Atransactions%2Cga%3AproductDetailViews&dimensions=ga%3AuserBucket%2Cga%3Asource%2Cga%3Adimension1&filters=ga%3Asource%3D%40line%3Bga%3Adimension1!%3D0%3Bga%3AproductDetailViews%3E%3D3%3Bga%3Asessions%3E%3D2%3Bga%3Atransactions%3E%3D1&segment=users%3A%3Acondition%3A%3Aga%3Asource%3D%40line%3Busers%3A%3Acondition%3A%3Aga%3Asessions%3E%3D2%3Busers%3A%3Acondition%3A%3Aga%3Atransactions%3E%3D1&include-empty-rows=false&max-results=1500
