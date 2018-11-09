@@ -3,7 +3,10 @@
 toc::[]
 
 == API How to
-https://github.com/pmvc-plugin/google_api/wiki
+* https://github.com/pmvc-plugin/google_api/wiki
+
+=== Explain parameters
+* https://developers.google.com/analytics/devguides/reporting/core/v4/reference
 
 == Python
 https://developers.google.com/analytics/devguides/reporting/core/v3/quickstart/service-py
