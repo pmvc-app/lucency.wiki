@@ -6,7 +6,7 @@ toc::[]
 * https://github.com/pmvc-plugin/google_api/wiki
 
 === Explain parameters
-* https://developers.google.com/analytics/devguides/reporting/core/v4/reference
+* https://developers.google.com/analytics/devguides/reporting/core/v3/reference
 
 == Python
 https://developers.google.com/analytics/devguides/reporting/core/v3/quickstart/service-py
