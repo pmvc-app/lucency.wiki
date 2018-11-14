@@ -39,3 +39,6 @@ https://ga-dev-tools.appspot.com/query-explorer/?start-date=18daysAgo&end-date=t
 
 === with transations session >2
 https://ga-dev-tools.appspot.com/query-explorer/?start-date=18daysAgo&end-date=today&metrics=ga%3Asessions%2Cga%3Atransactions%2Cga%3AproductDetailViews&dimensions=ga%3AuserBucket%2Cga%3Asource%2Cga%3Adimension1&filters=ga%3Asource%3D%40line%3Bga%3Adimension1!%3D0%3Bga%3AproductDetailViews%3E%3D3%3Bga%3Asessions%3E%3D2%3Bga%3Atransactions%3E%3D1&segment=users%3A%3Acondition%3A%3Aga%3Asource%3D%40line%3Busers%3A%3Acondition%3A%3Aga%3Asessions%3E%3D2%3Busers%3A%3Acondition%3A%3Aga%3Atransactions%3E%3D1&include-empty-rows=false&max-results=1500
+
+== Error
+https://ga-dev-tools.appspot.com/query-explorer/?start-date=today&end-date=today&metrics=ga%3AtotalEvents&dimensions=ga%3Abrowser%2Cga%3AeventLabel%2Cga%3AdateHourMinute&sort=-ga%3AdateHourMinute&filters=ga%3AeventAction%3D%3DScriptError&include-empty-rows=false
