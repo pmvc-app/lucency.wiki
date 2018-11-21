@@ -1,3 +1,6 @@
 :toc:
 :toc-placement!:
 toc::[]
+
+== API
+https://developers.google.com/analytics/devguides/reporting/core/v3/segments
