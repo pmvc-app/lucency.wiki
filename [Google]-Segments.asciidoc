@@ -4,3 +4,6 @@ toc::[]
 
 == API
 https://developers.google.com/analytics/devguides/reporting/core/v3/segments
+
+== Segments: list
+https://developers.google.com/analytics/devguides/config/mgmt/v3/mgmtReference/management/segments/list?apix_params=%7B%7D#try-it
