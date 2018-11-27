@@ -44,3 +44,6 @@ toc::[]
 
 == 電商網站通常怎麼提高訂單轉化率
 * https://www.zhihu.com/question/19769120
+
+== 如何轉行做數據分析--電商版
+https://zhuanlan.zhihu.com/p/26529507
