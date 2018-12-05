@@ -3,7 +3,10 @@
 toc::[]
 
 == Hit Builder
-https://www.optimizesmart.com/understanding-universal-analytics-measurement-protocol
+* Generate
+** https://ga-dev-tools.appspot.com/hit-builder/
+* DOC
+** https://www.optimizesmart.com/understanding-universal-analytics-measurement-protocol
 
 == API
 https://github.com/pmvc-app/lucency/wiki/%5BGoogle%5D-analytics-api
