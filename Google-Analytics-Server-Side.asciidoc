@@ -7,6 +7,8 @@ toc::[]
 ** https://ga-dev-tools.appspot.com/hit-builder/
 * DOC
 ** https://www.optimizesmart.com/understanding-universal-analytics-measurement-protocol
+* Measurement Protocol
+** https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters
 
 == API
 https://github.com/pmvc-app/lucency/wiki/%5BGoogle%5D-analytics-api
