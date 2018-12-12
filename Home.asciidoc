@@ -22,6 +22,8 @@ toc::[]
 ** https://analytics.google.com/
 * Google Search Console
 ** https://www.google.com/webmasters/tools/home
+* Sessions
+** https://support.google.com/analytics/answer/2731565
 
 == Heap
    * https://heapanalytics.com/app/visualizer
