@@ -5,10 +5,10 @@ toc::[]
 = Welcome to the lucency wiki!
 
 == Facebook pixel
-* custom-conversions
-** https://www.facebook.com/ads/manager/custom-conversions/
 * Action list
 ** https://github.com/pmvc-app/lucency/wiki/Facebook-Pixel-Events
+* custom-conversions
+** https://www.facebook.com/ads/manager/custom-conversions/
 * Facebook audience insights
 ** https://www.facebook.com/ads/audience-insights
 * Facebook analytics
