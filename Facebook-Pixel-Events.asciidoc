@@ -3,6 +3,8 @@
 toc::[]
 
 = Action List
-** https://developers.facebook.com/docs/facebook-pixel/implementation/conversion-tracking
+* Action Table List (Event)
 ** https://developers.facebook.com/docs/facebook-pixel/api-reference
+* How to use?
+** https://developers.facebook.com/docs/facebook-pixel/implementation/conversion-tracking
 ** https://www.facebook.com/business/help/952192354843755
