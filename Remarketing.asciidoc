@@ -1,1 +1,8 @@
+:toc:
+:toc-placement!:
+toc::[]
+
 = Google remarketing
+
+== 在 Google Ads 中使用您的再行銷目標對象
+* https://support.google.com/analytics/answer/2611291
