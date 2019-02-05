@@ -3,8 +3,6 @@
 toc::[]
 
 = Tag Manager (Ecommerce Tracking)
-   * https://support.google.com/tagmanager/answer/6107169
-   * https://developers.google.com/tag-manager/enhanced-ecommerce
 
 == Demo site
    * https://enhancedecommerce.appspot.com/
@@ -22,6 +20,8 @@ toc::[]
 === Missing Ecommerce data
    * https://support.google.com/analytics/answer/1037063?hl=en
 
+=== Analyze Enhanced Ecommerce data
+   * https://support.google.com/analytics/answer/6014873?hl=zh-Hant
 
 === Remarketing audiences you create
    * https://support.google.com/analytics/answer/2611820
@@ -33,8 +33,9 @@ toc::[]
    ** https://www.simoahava.com/analytics/enhanced-ecommerce-guide-for-google-tag-manager/
 
 == Params
-=== Analyze Enhanced Ecommerce data
-   * https://support.google.com/analytics/answer/6014873?hl=zh-Hant
+=== Enhanced Ecommerce params
+   * https://support.google.com/tagmanager/answer/6107169
+   * https://developers.google.com/tag-manager/enhanced-ecommerce
 
 === Analytics
    * https://developers.google.com/analytics/devguides/collection/analyticsjs/enhanced-ecommerce
