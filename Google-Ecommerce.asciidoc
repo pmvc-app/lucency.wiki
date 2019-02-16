@@ -13,8 +13,6 @@ toc::[]
    ** How Enhanced Ecommerce checkout-behavior dimensions map to funnel-step metrics
    * After inspect Google Ecommerce demo store, after each checkout_option need call checkout again
 
-== Ecommerce dimension list
-   * https://developers.google.com/analytics/devguides/reporting/core/dimsmets#view=detail&group=ecommerce
 
 == Data
 === Missing Ecommerce data
@@ -33,6 +31,9 @@ toc::[]
    ** https://www.simoahava.com/analytics/enhanced-ecommerce-guide-for-google-tag-manager/
 
 == Params
+=== Ecommerce dimension list
+   * https://developers.google.com/analytics/devguides/reporting/core/dimsmets#view=detail&group=ecommerce
+
 === Enhanced Ecommerce params
    * https://developers.google.com/tag-manager/enhanced-ecommerce
    ** https://support.google.com/tagmanager/answer/6107169
