@@ -34,8 +34,8 @@ toc::[]
 
 == Params
 === Enhanced Ecommerce params
-   * https://support.google.com/tagmanager/answer/6107169
    * https://developers.google.com/tag-manager/enhanced-ecommerce
+   ** https://support.google.com/tagmanager/answer/6107169
 
 === Analytics
    * https://developers.google.com/analytics/devguides/collection/analyticsjs/enhanced-ecommerce
