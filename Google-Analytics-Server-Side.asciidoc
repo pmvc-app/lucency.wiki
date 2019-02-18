@@ -2,16 +2,18 @@
 :toc-placement!:
 toc::[]
 
-== Hit Builder
+== Hit Builder (Measurement Protocol)
 * Generate
 ** https://ga-dev-tools.appspot.com/hit-builder/
 * DOC
 ** https://www.optimizesmart.com/understanding-universal-analytics-measurement-protocol
-* Measurement Protocol Parameters
-** https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters
-** https://www.cheatography.com/dmpg-tom/cheat-sheets/google-universal-analytics-url-collect-parameters/
 * Samples
 ** https://developers.google.com/analytics/devguides/collection/protocol/v1/devguide#commonhits
+
+=== Measurement Protocol Parameters
+* https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters
+* https://www.cheatography.com/dmpg-tom/cheat-sheets/google-universal-analytics-url-collect-parameters/
+
 
 == API
 https://github.com/pmvc-app/lucency/wiki/%5BGoogle%5D-analytics-api
