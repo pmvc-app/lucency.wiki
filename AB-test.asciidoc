@@ -1,0 +1,3 @@
+
+== Pass params from gtag to ga
+https://stackoverflow.com/questions/48386350/google-tag-manager-optimize-server-side-experiment-sending-variation
