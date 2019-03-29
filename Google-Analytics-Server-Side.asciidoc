@@ -7,7 +7,7 @@ toc::[]
 ** https://ga-dev-tools.appspot.com/hit-builder/
 * DOC
 ** https://www.optimizesmart.com/understanding-universal-analytics-measurement-protocol
-* Samples
+* Measurement Protocol Samples
 ** https://developers.google.com/analytics/devguides/collection/protocol/v1/devguide#commonhits
 
 === Measurement Protocol Parameters
