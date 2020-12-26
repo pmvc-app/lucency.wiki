@@ -11,3 +11,5 @@ https://www.analyticsmania.com/post/how-to-track-events-with-google-analytics-4-
 = Ecommerce (GA4)
 * https://developers.google.com/tag-manager/ecommerce-ga4
 * https://www.simoahava.com/analytics/google-analytics-4-ecommerce-guide-google-tag-manager/
+* Events: Retail/Ecommerce
+** https://support.google.com/analytics/answer/9268036?hl=en
