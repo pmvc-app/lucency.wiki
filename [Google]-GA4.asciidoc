@@ -9,4 +9,5 @@ https://support.google.com/tagmanager/answer/9442095?hl=en
 https://www.analyticsmania.com/post/how-to-track-events-with-google-analytics-4-and-google-tag-manager/
 
 = Ecommerce (GA4)
-https://developers.google.com/tag-manager/ecommerce-ga4
+* https://developers.google.com/tag-manager/ecommerce-ga4
+* https://www.simoahava.com/analytics/google-analytics-4-ecommerce-guide-google-tag-manager/
