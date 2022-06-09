@@ -29,4 +29,5 @@ https://github.com/pmvc-app/lucency/wiki/Google-Analytics-Server-Side
 * https://minimalanalytics.com/
 
 == Session
-* https://support.google.com/analytics/answer/9964640#sessions
+* [UA] https://support.google.com/analytics/answer/2731565
+* [GA4] https://support.google.com/analytics/answer/9964640#sessions
