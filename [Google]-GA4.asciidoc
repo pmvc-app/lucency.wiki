@@ -16,4 +16,4 @@ https://www.analyticsmania.com/post/how-to-track-events-with-google-analytics-4-
 
 = Measurement
 * <<Google-Analytics-Server-Side>>
-    * https://www.thyngster.com/ga4-measurement-protocol-cheatsheet/
+** https://www.thyngster.com/ga4-measurement-protocol-cheatsheet/
